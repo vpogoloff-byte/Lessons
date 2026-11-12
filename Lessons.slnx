@@ -17,6 +17,7 @@
   <Project Path="MatrixBasics/MatrixBasics.csproj" Id="bbf2a1cf-58e7-450a-a857-40e0cad2b5aa" />
   <Project Path="NestedLoopsTriangles/NestedLoopsTriangles.csproj" Id="7ae5bf60-f6dc-4bb3-9612-1dfc6db4e0ef" />
   <Project Path="PrintStringMethod/PrintStringMethod.csproj" Id="60156e90-a769-4841-8838-898ca49d3908" />
+  <Project Path="RecursionPractice/RecursionPractice.csproj" Id="85963cd5-233a-4ede-9cb4-45a77df4fb4b" />
   <Project Path="SumOfThree/SumOfThree.csproj" Id="adf6b38b-b90d-44dd-9e1c-15a0f522f973" />
   <Project Path="YandexCodeRunTasks/Go/YandexCodeRunTasks.csproj" Id="4ccb202f-d696-4ce8-b1b8-ba7b5a0ea65d" />
 </Solution>
